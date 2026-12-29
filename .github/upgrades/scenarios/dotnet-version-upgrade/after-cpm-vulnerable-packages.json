@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "parameters": "--vulnerable",
+  "sources": [
+    "https://api.nuget.org/v3/index.json",
+    "C:/Program Files (x86)/Microsoft SDKs/NuGetPackages/",
+    "https://www.myget.org/F/stackoverflow/api/v3/index.json"
+  ],
+  "projects": [
+    {
+      "path": "C:/dev/solutions/RadiocomDataAggregationEngine/RadiocomDataAggregationEngine/RadiocomDataAggregationEngine.csproj"
+    },
+    {
+      "path": "C:/dev/solutions/RadiocomDataAggregationEngine/Czf.Radiocom.Event.Repository/Czf.Radiocom.Event.Repository.csproj",
+      "frameworks": [
+        {
+          "framework": "net6.0",
+          "topLevelPackages": [
+            {
+              "id": "System.Data.SqlClient",
+              "requestedVersion": "4.8.2",
+              "resolvedVersion": "4.8.2",
+              "vulnerabilities": [
+                {
+                  "severity": "Moderate",
+                  "advisoryurl": "https://github.com/advisories/GHSA-8g2p-5pqh-5jmc"
+                },
+                {
+                  "severity": "High",
+                  "advisoryurl": "https://github.com/advisories/GHSA-98g6-xh36-x2p7"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "C:/dev/solutions/RadiocomDataAggregationEngine/Czf.Radiocom.Aggregation.Contracts/Czf.Radiocom.Aggregation.Contracts.csproj"
+    },
+    {
+      "path": "C:/dev/solutions/RadiocomDataAggregationEngine/Czf.Radiocom.Aggregation.Entities/Czf.Radiocom.Aggregation.Entities.csproj"
+    },
+    {
+      "path": "C:/dev/solutions/RadiocomDataAggregationEngine/Czf.Radiocom.Tests/Czf.Radiocom.Tests.csproj"
+    },
+    {
+      "path": "C:/dev/solutions/RadiocomDataAggregationEngine/Czf.Radiocom.Aggregation.Cache/Czf.Radiocom.Aggregation.Cache.csproj"
+    },
+    {
+      "path": "C:/dev/solutions/RadiocomDataAggregationEngine/Czf.Radiocom.Aggregation.App/Czf.Radiocom.Aggregation.App.csproj"
+    },
+    {
+      "path": "C:/dev/solutions/RadiocomDataAggregationEngine/Czf.Radiocom.Repository/Czf.Radiocom.Repository.csproj",
+      "frameworks": [
+        {
+          "framework": "net6.0",
+          "topLevelPackages": [
+            {
+              "id": "Azure.Identity",
+              "requestedVersion": "1.3.0",
+              "resolvedVersion": "1.3.0",
+              "vulnerabilities": [
+                {
+                  "severity": "Moderate",
+                  "advisoryurl": "https://github.com/advisories/GHSA-m5vv-6r4h-3vj9"
+                },
+                {
+                  "severity": "Moderate",
+                  "advisoryurl": "https://github.com/advisories/GHSA-wvxc-855f-jvrv"
+                },
+                {
+                  "severity": "High",
+                  "advisoryurl": "https://github.com/advisories/GHSA-5mfx-4wcx-rv27"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "C:/dev/solutions/RadiocomDataAggregationEngine/Czf.Radiocom.Shared.Contracts/Czf.Radiocom.Shared.csproj",
+      "frameworks": [
+        {
+          "framework": "net6.0",
+          "topLevelPackages": [
+            {
+              "id": "System.Data.SqlClient",
+              "requestedVersion": "4.8.2",
+              "resolvedVersion": "4.8.2",
+              "vulnerabilities": [
+                {
+                  "severity": "Moderate",
+                  "advisoryurl": "https://github.com/advisories/GHSA-8g2p-5pqh-5jmc"
+                },
+                {
+                  "severity": "High",
+                  "advisoryurl": "https://github.com/advisories/GHSA-98g6-xh36-x2p7"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
