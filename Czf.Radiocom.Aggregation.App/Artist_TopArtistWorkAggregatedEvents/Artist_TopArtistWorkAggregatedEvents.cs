@@ -4,8 +4,8 @@ using Czf.Radiocom.Aggregation.Contracts;
 using Czf.Radiocom.Aggregation.Contracts.Values;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.Azure.WebJobs;
-using Microsoft.Azure.WebJobs.Extensions.Http;
+using Microsoft.Azure.Functions.Worker;
+using Microsoft.Azure.Functions.Worker.Http;
 using Microsoft.Extensions.Logging;
 using Newtonsoft.Json;
 using RadiocomDataAggregationEngine.Artist;
@@ -15,23 +15,25 @@ namespace Czf.Radiocom.Aggregation.App.Artist_TopArtistWorkAggregatedEvents
     public class Artist_TopArtistWorkAggregatedEvents
     {
         private readonly Artist_TopArtistWorkAggregatedEventsRequestEngine _artist_TopArtistWorkAggregatedEventsRequestEngine;
+        private readonly ILogger<Artist_TopArtistWorkAggregatedEvents> _logger;
 
-        public Artist_TopArtistWorkAggregatedEvents(Artist_TopArtistWorkAggregatedEventsRequestEngine artist_TopArtistWorkAggregatedEventsRequestEngine)
+        public Artist_TopArtistWorkAggregatedEvents(
+            Artist_TopArtistWorkAggregatedEventsRequestEngine artist_TopArtistWorkAggregatedEventsRequestEngine,
+            ILogger<Artist_TopArtistWorkAggregatedEvents> logger)
         {
             _artist_TopArtistWorkAggregatedEventsRequestEngine = artist_TopArtistWorkAggregatedEventsRequestEngine;
+            _logger = logger;
         }
 
-        [FunctionName("Artist_TopArtistWorkAggregatedEvents")]
+        [Function("Artist_TopArtistWorkAggregatedEvents")]
         public async Task<IActionResult> Run(
-            [HttpTrigger(AuthorizationLevel.Anonymous, "get", "post", Route = null)] HttpRequest req,
-            ILogger log)
+            [HttpTrigger(AuthorizationLevel.Anonymous, "get", "post", Route = null)] HttpRequest req)
         {
-            log.LogInformation("C# HTTP trigger function processed a request.");
+            _logger.LogInformation("C# HTTP trigger function processed a request.");
 
             string requestBody = await new StreamReader(req.Body).ReadToEndAsync();
             var data = JsonConvert.DeserializeObject<Artist_TopArtistWorkAggregatedEventsRequest>(requestBody);
             var result = _artist_TopArtistWorkAggregatedEventsRequestEngine.GetTopNArtistWorkAggregatedEvents(data);
-
 
             return new OkObjectResult(result);
         }
@@ -40,7 +42,7 @@ namespace Czf.Radiocom.Aggregation.App.Artist_TopArtistWorkAggregatedEvents
         {
             public int ArtistId { get; set; }
             public int TopN { get; set; }
-            public TimeSeries TimeSeries{get; set;}
+            public TimeSeries TimeSeries { get; set; }
         }
     }
 }

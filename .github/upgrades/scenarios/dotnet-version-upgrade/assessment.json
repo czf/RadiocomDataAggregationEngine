@@ -1,0 +1,1226 @@
+{
+  "settings": {
+    "components": {
+      "code": true,
+      "binaries": false
+    },
+    "targetId": "net11.0",
+    "targetDisplayName": ".NETCoreApp,Version=v11.0"
+  },
+  "analysisStartTime": "2026-12-28T16:59:03.0634876Z",
+  "analysisEndTime": "2026-12-28T16:59:05.8652816Z",
+  "privacyModeHelpUrl": "https://go.microsoft.com/fwlink/?linkid=2270980",
+  "stats": {
+    "summary": {
+      "projects": 9,
+      "issues": 7,
+      "incidents": 34,
+      "effort": 36
+    },
+    "charts": {
+      "severity": {
+        "Mandatory": 10,
+        "Optional": 7,
+        "Potential": 17,
+        "Information": 0
+      },
+      "category": {
+        "Project": 9,
+        "NuGet": 12,
+        "Api": 12,
+        "AzureFunctionsUpgrade": 1
+      }
+    }
+  },
+  "projects": [
+    {
+      "path": "Czf.Radiocom.Aggregation.App\\Czf.Radiocom.Aggregation.App.csproj",
+      "startingProject": true,
+      "issues": 4,
+      "storyPoints": 6,
+      "properties": {
+        "appName": "Czf.Radiocom.Aggregation.App",
+        "projectKind": "AzureFunctions",
+        "frameworks": [
+          "net10.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 13,
+        "numberOfCodeFiles": 10,
+        "linesTotal": 512,
+        "linesOfCode": 463,
+        "totalApiScanned": 893,
+        "minLinesOfCodeToChange": 1,
+        "maxLinesOfCodeToChange": 1
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "fd51bc53-4a3e-45c2-84ea-11486a9dea5c",
+          "ruleId": "AzureFunctionsUpgrade.0002",
+          "projectPath": "Czf.Radiocom.Aggregation.App\\Czf.Radiocom.Aggregation.App.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "Czf.Radiocom.Aggregation.App\\Czf.Radiocom.Aggregation.App.csproj"
+          }
+        },
+        {
+          "incidentId": "2482aaeb-44c1-48e9-a34e-bf496889ccf6",
+          "ruleId": "NuGet.0002",
+          "projectPath": "Czf.Radiocom.Aggregation.App\\Czf.Radiocom.Aggregation.App.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.AspNetCore.Mvc.NewtonsoftJson, 10.0.16\n\nRecommendation:\n\nRemove Microsoft.AspNetCore.Mvc.NewtonsoftJson, and replace with new package Microsoft.AspNetCore.Mvc.NewtonsoftJson 11.0.1",
+              "protected": "Microsoft.AspNetCore.Mvc.NewtonsoftJson, 10.0.16\n\nRecommendation:\n\nRemove Microsoft.AspNetCore.Mvc.NewtonsoftJson, and replace with new package Microsoft.AspNetCore.Mvc.NewtonsoftJson 11.0.1"
+            },
+            "kind": "File",
+            "path": "Czf.Radiocom.Aggregation.App\\Czf.Radiocom.Aggregation.App.csproj",
+            "snippet": "Microsoft.AspNetCore.Mvc.NewtonsoftJson, 10.0.16\n\nRecommendation:\n\nRemove Microsoft.AspNetCore.Mvc.NewtonsoftJson, and replace with new package Microsoft.AspNetCore.Mvc.NewtonsoftJson 11.0.1",
+            "protectedSnippet": "Microsoft.AspNetCore.Mvc.NewtonsoftJson, 10.0.16\n\nRecommendation:\n\nRemove Microsoft.AspNetCore.Mvc.NewtonsoftJson, and replace with new package Microsoft.AspNetCore.Mvc.NewtonsoftJson 11.0.1",
+            "label": "Microsoft.AspNetCore.Mvc.NewtonsoftJson 10.0.16",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Mvc.NewtonsoftJson",
+              "PackageVersion": "10.0.16",
+              "PackageNewVersion": "11.0.1",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "9e3e9432-cfb3-4340-b33f-17b84e852ee4",
+          "ruleId": "Project.0002",
+          "projectPath": "Czf.Radiocom.Aggregation.App\\Czf.Radiocom.Aggregation.App.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net10.0\nRecommended target framework: net11.0",
+              "protected": "Current target framework: net10.0\nRecommended target framework: net11.0"
+            },
+            "kind": "File",
+            "path": "Czf.Radiocom.Aggregation.App\\Czf.Radiocom.Aggregation.App.csproj",
+            "snippet": "Current target framework: net10.0\nRecommended target framework: net11.0",
+            "protectedSnippet": "Current target framework: net10.0\nRecommended target framework: net11.0",
+            "properties": {
+              "CurrentTargetFramework": "net10.0",
+              "RecommendedTargetFramework": "net11.0"
+            }
+          }
+        },
+        {
+          "incidentId": "42f5b55e-1f3d-4e22-8055-3ac5d472f195",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: IHost.RunAsync and IHost.StopAsync throw when a BackgroundService fails ",
+          "projectPath": "Czf.Radiocom.Aggregation.App\\Czf.Radiocom.Aggregation.App.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "builder.Build().Run();",
+              "protected": "M:Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.Run(Microsoft.Extensions.Hosting.IHost)"
+            },
+            "kind": "File",
+            "path": "Czf.Radiocom.Aggregation.App\\Program.cs",
+            "snippet": "builder.Build().Run();",
+            "protectedSnippet": "M:Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.Run(Microsoft.Extensions.Hosting.IHost)",
+            "label": "M:Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.Run(Microsoft.Extensions.Hosting.IHost)",
+            "properties": {
+              "CharCount": "7059"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/extensions/11/ihost-runasync-stopasync-throw-backgroundservice-failure.md",
+                "isCustom": false
+              }
+            ],
+            "line": 137,
+            "column": 0
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "Czf.Radiocom.Aggregation.Cache\\Czf.Radiocom.Aggregation.Cache.csproj",
+      "startingProject": true,
+      "issues": 2,
+      "storyPoints": 2,
+      "properties": {
+        "appName": "Czf.Radiocom.Aggregation.Cache",
+        "projectKind": "ClassLibrary",
+        "frameworks": [
+          "net6.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 5,
+        "numberOfCodeFiles": 5,
+        "linesTotal": 574,
+        "linesOfCode": 574,
+        "totalApiScanned": 509,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "1dbfce2e-2233-40e2-8adc-014a04d48fac",
+          "ruleId": "NuGet.0005",
+          "projectPath": "Czf.Radiocom.Aggregation.Cache\\Czf.Radiocom.Aggregation.Cache.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Azure.Cosmos.Table, 1.0.8\n\nRecommendation:\n\nPlease note, this package is obsolete as of 3/31/2023 and is no longer maintained or monitored. Microsoft encourages you to upgrade to the replacement package, Azure.Data.Tables, to continue receiving updates. Refer to the migration guide (https://github.com/Azure/azure-sdk-for-net/blob/main/sdk/tables/Azure.Data.Tables/MigrationGuide.md) for guidance on upgrading. Refer to our deprecation policy (https://aka.ms/azsdk/support-policies) for more details.\nRemove Microsoft.Azure.Cosmos.Table, and replace with new package Microsoft.Azure.Cosmos.Table, 1.0.8",
+              "protected": "Microsoft.Azure.Cosmos.Table, 1.0.8\n\nRecommendation:\n\nPlease note, this package is obsolete as of 3/31/2023 and is no longer maintained or monitored. Microsoft encourages you to upgrade to the replacement package, Azure.Data.Tables, to continue receiving updates. Refer to the migration guide (https://github.com/Azure/azure-sdk-for-net/blob/main/sdk/tables/Azure.Data.Tables/MigrationGuide.md) for guidance on upgrading. Refer to our deprecation policy (https://aka.ms/azsdk/support-policies) for more details.\nRemove Microsoft.Azure.Cosmos.Table, and replace with new package Microsoft.Azure.Cosmos.Table, 1.0.8"
+            },
+            "kind": "File",
+            "path": "Czf.Radiocom.Aggregation.Cache\\Czf.Radiocom.Aggregation.Cache.csproj",
+            "snippet": "Microsoft.Azure.Cosmos.Table, 1.0.8\n\nRecommendation:\n\nPlease note, this package is obsolete as of 3/31/2023 and is no longer maintained or monitored. Microsoft encourages you to upgrade to the replacement package, Azure.Data.Tables, to continue receiving updates. Refer to the migration guide (https://github.com/Azure/azure-sdk-for-net/blob/main/sdk/tables/Azure.Data.Tables/MigrationGuide.md) for guidance on upgrading. Refer to our deprecation policy (https://aka.ms/azsdk/support-policies) for more details.\nRemove Microsoft.Azure.Cosmos.Table, and replace with new package Microsoft.Azure.Cosmos.Table, 1.0.8",
+            "protectedSnippet": "Microsoft.Azure.Cosmos.Table, 1.0.8\n\nRecommendation:\n\nPlease note, this package is obsolete as of 3/31/2023 and is no longer maintained or monitored. Microsoft encourages you to upgrade to the replacement package, Azure.Data.Tables, to continue receiving updates. Refer to the migration guide (https://github.com/Azure/azure-sdk-for-net/blob/main/sdk/tables/Azure.Data.Tables/MigrationGuide.md) for guidance on upgrading. Refer to our deprecation policy (https://aka.ms/azsdk/support-policies) for more details.\nRemove Microsoft.Azure.Cosmos.Table, and replace with new package Microsoft.Azure.Cosmos.Table, 1.0.8",
+            "label": "Microsoft.Azure.Cosmos.Table 1.0.8",
+            "properties": {
+              "PackageId": "Microsoft.Azure.Cosmos.Table",
+              "PackageVersion": "1.0.8",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "c0fdbcff-258c-4e47-b170-fb11021fc47c",
+          "ruleId": "Project.0002",
+          "projectPath": "Czf.Radiocom.Aggregation.Cache\\Czf.Radiocom.Aggregation.Cache.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net6.0\nRecommended target framework: net11.0",
+              "protected": "Current target framework: net6.0\nRecommended target framework: net11.0"
+            },
+            "kind": "File",
+            "path": "Czf.Radiocom.Aggregation.Cache\\Czf.Radiocom.Aggregation.Cache.csproj",
+            "snippet": "Current target framework: net6.0\nRecommended target framework: net11.0",
+            "protectedSnippet": "Current target framework: net6.0\nRecommended target framework: net11.0",
+            "properties": {
+              "CurrentTargetFramework": "net6.0",
+              "RecommendedTargetFramework": "net11.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "Czf.Radiocom.Aggregation.Contracts\\Czf.Radiocom.Aggregation.Contracts.csproj",
+      "startingProject": true,
+      "issues": 1,
+      "storyPoints": 1,
+      "properties": {
+        "appName": "Czf.Radiocom.Aggregation.Contracts",
+        "projectKind": "ClassLibrary",
+        "frameworks": [
+          "net6.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 16,
+        "numberOfCodeFiles": 16,
+        "linesTotal": 206,
+        "linesOfCode": 206,
+        "totalApiScanned": 119,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "a9111bb7-02c8-4793-b9b2-2c8f68fcaeb4",
+          "ruleId": "Project.0002",
+          "projectPath": "Czf.Radiocom.Aggregation.Contracts\\Czf.Radiocom.Aggregation.Contracts.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net6.0\nRecommended target framework: net11.0",
+              "protected": "Current target framework: net6.0\nRecommended target framework: net11.0"
+            },
+            "kind": "File",
+            "path": "Czf.Radiocom.Aggregation.Contracts\\Czf.Radiocom.Aggregation.Contracts.csproj",
+            "snippet": "Current target framework: net6.0\nRecommended target framework: net11.0",
+            "protectedSnippet": "Current target framework: net6.0\nRecommended target framework: net11.0",
+            "properties": {
+              "CurrentTargetFramework": "net6.0",
+              "RecommendedTargetFramework": "net11.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "Czf.Radiocom.Aggregation.Entities\\Czf.Radiocom.Aggregation.Entities.csproj",
+      "startingProject": true,
+      "issues": 1,
+      "storyPoints": 1,
+      "properties": {
+        "appName": "Czf.Radiocom.Aggregation.Entities",
+        "projectKind": "ClassLibrary",
+        "frameworks": [
+          "net6.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 4,
+        "numberOfCodeFiles": 4,
+        "linesTotal": 56,
+        "linesOfCode": 56,
+        "totalApiScanned": 37,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "afd2ed64-9680-4329-ab5a-dc260965d1b1",
+          "ruleId": "Project.0002",
+          "projectPath": "Czf.Radiocom.Aggregation.Entities\\Czf.Radiocom.Aggregation.Entities.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net6.0\nRecommended target framework: net11.0",
+              "protected": "Current target framework: net6.0\nRecommended target framework: net11.0"
+            },
+            "kind": "File",
+            "path": "Czf.Radiocom.Aggregation.Entities\\Czf.Radiocom.Aggregation.Entities.csproj",
+            "snippet": "Current target framework: net6.0\nRecommended target framework: net11.0",
+            "protectedSnippet": "Current target framework: net6.0\nRecommended target framework: net11.0",
+            "properties": {
+              "CurrentTargetFramework": "net6.0",
+              "RecommendedTargetFramework": "net11.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "Czf.Radiocom.Event.Repository\\Czf.Radiocom.Event.Repository.csproj",
+      "startingProject": true,
+      "issues": 3,
+      "storyPoints": 3,
+      "properties": {
+        "appName": "Czf.Radiocom.Event.Repository",
+        "projectKind": "ClassLibrary",
+        "frameworks": [
+          "net6.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 5,
+        "numberOfCodeFiles": 5,
+        "linesTotal": 165,
+        "linesOfCode": 165,
+        "totalApiScanned": 113,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "44d610a1-14f2-41b8-874a-800ff6beea63",
+          "ruleId": "NuGet.0002",
+          "projectPath": "Czf.Radiocom.Event.Repository\\Czf.Radiocom.Event.Repository.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.Options, 3.1.13\n\nRecommendation:\n\nRemove Microsoft.Extensions.Options, and replace with new package Microsoft.Extensions.Options 11.0.1",
+              "protected": "Microsoft.Extensions.Options, 3.1.13\n\nRecommendation:\n\nRemove Microsoft.Extensions.Options, and replace with new package Microsoft.Extensions.Options 11.0.1"
+            },
+            "kind": "File",
+            "path": "Czf.Radiocom.Event.Repository\\Czf.Radiocom.Event.Repository.csproj",
+            "snippet": "Microsoft.Extensions.Options, 3.1.13\n\nRecommendation:\n\nRemove Microsoft.Extensions.Options, and replace with new package Microsoft.Extensions.Options 11.0.1",
+            "protectedSnippet": "Microsoft.Extensions.Options, 3.1.13\n\nRecommendation:\n\nRemove Microsoft.Extensions.Options, and replace with new package Microsoft.Extensions.Options 11.0.1",
+            "label": "Microsoft.Extensions.Options 3.1.13",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.Options",
+              "PackageVersion": "3.1.13",
+              "PackageNewVersion": "11.0.1",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "faa92682-0066-4231-970f-1f8014166b61",
+          "ruleId": "NuGet.0004",
+          "projectPath": "Czf.Radiocom.Event.Repository\\Czf.Radiocom.Event.Repository.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Data.SqlClient, 4.8.2\n\nRecommendation:\n\nSystem.Data.SqlClient, 4.9.1",
+              "protected": "System.Data.SqlClient, 4.8.2\n\nRecommendation:\n\nSystem.Data.SqlClient, 4.9.1"
+            },
+            "kind": "File",
+            "path": "Czf.Radiocom.Event.Repository\\Czf.Radiocom.Event.Repository.csproj",
+            "snippet": "System.Data.SqlClient, 4.8.2\n\nRecommendation:\n\nSystem.Data.SqlClient, 4.9.1",
+            "protectedSnippet": "System.Data.SqlClient, 4.8.2\n\nRecommendation:\n\nSystem.Data.SqlClient, 4.9.1",
+            "label": "System.Data.SqlClient 4.8.2",
+            "properties": {
+              "PackageId": "System.Data.SqlClient",
+              "PackageVersion": "4.8.2",
+              "PackageNewVersion": "4.9.1",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "7100dc2e-2dd5-4a30-a549-cb37f9c4e0d2",
+          "ruleId": "Project.0002",
+          "projectPath": "Czf.Radiocom.Event.Repository\\Czf.Radiocom.Event.Repository.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net6.0\nRecommended target framework: net11.0",
+              "protected": "Current target framework: net6.0\nRecommended target framework: net11.0"
+            },
+            "kind": "File",
+            "path": "Czf.Radiocom.Event.Repository\\Czf.Radiocom.Event.Repository.csproj",
+            "snippet": "Current target framework: net6.0\nRecommended target framework: net11.0",
+            "protectedSnippet": "Current target framework: net6.0\nRecommended target framework: net11.0",
+            "properties": {
+              "CurrentTargetFramework": "net6.0",
+              "RecommendedTargetFramework": "net11.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "Czf.Radiocom.Repository\\Czf.Radiocom.Repository.csproj",
+      "startingProject": true,
+      "issues": 5,
+      "storyPoints": 14,
+      "properties": {
+        "appName": "Czf.Radiocom.Repository",
+        "projectKind": "ClassLibrary",
+        "frameworks": [
+          "net6.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 13,
+        "numberOfCodeFiles": 13,
+        "linesTotal": 546,
+        "linesOfCode": 546,
+        "totalApiScanned": 425,
+        "minLinesOfCodeToChange": 8,
+        "maxLinesOfCodeToChange": 8
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "3c83b59e-ffb4-40b0-91de-361494dd8ad5",
+          "ruleId": "NuGet.0002",
+          "projectPath": "Czf.Radiocom.Repository\\Czf.Radiocom.Repository.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.Logging.Abstractions, 3.1.13\n\nRecommendation:\n\nRemove Microsoft.Extensions.Logging.Abstractions, and replace with new package Microsoft.Extensions.Logging.Abstractions 11.0.1",
+              "protected": "Microsoft.Extensions.Logging.Abstractions, 3.1.13\n\nRecommendation:\n\nRemove Microsoft.Extensions.Logging.Abstractions, and replace with new package Microsoft.Extensions.Logging.Abstractions 11.0.1"
+            },
+            "kind": "File",
+            "path": "Czf.Radiocom.Repository\\Czf.Radiocom.Repository.csproj",
+            "snippet": "Microsoft.Extensions.Logging.Abstractions, 3.1.13\n\nRecommendation:\n\nRemove Microsoft.Extensions.Logging.Abstractions, and replace with new package Microsoft.Extensions.Logging.Abstractions 11.0.1",
+            "protectedSnippet": "Microsoft.Extensions.Logging.Abstractions, 3.1.13\n\nRecommendation:\n\nRemove Microsoft.Extensions.Logging.Abstractions, and replace with new package Microsoft.Extensions.Logging.Abstractions 11.0.1",
+            "label": "Microsoft.Extensions.Logging.Abstractions 3.1.13",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.Logging.Abstractions",
+              "PackageVersion": "3.1.13",
+              "PackageNewVersion": "11.0.1",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "04f350c3-d33f-45c1-ac70-f3d1ec8d6202",
+          "ruleId": "NuGet.0002",
+          "projectPath": "Czf.Radiocom.Repository\\Czf.Radiocom.Repository.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.Options, 3.1.13\n\nRecommendation:\n\nRemove Microsoft.Extensions.Options, and replace with new package Microsoft.Extensions.Options 11.0.1",
+              "protected": "Microsoft.Extensions.Options, 3.1.13\n\nRecommendation:\n\nRemove Microsoft.Extensions.Options, and replace with new package Microsoft.Extensions.Options 11.0.1"
+            },
+            "kind": "File",
+            "path": "Czf.Radiocom.Repository\\Czf.Radiocom.Repository.csproj",
+            "snippet": "Microsoft.Extensions.Options, 3.1.13\n\nRecommendation:\n\nRemove Microsoft.Extensions.Options, and replace with new package Microsoft.Extensions.Options 11.0.1",
+            "protectedSnippet": "Microsoft.Extensions.Options, 3.1.13\n\nRecommendation:\n\nRemove Microsoft.Extensions.Options, and replace with new package Microsoft.Extensions.Options 11.0.1",
+            "label": "Microsoft.Extensions.Options 3.1.13",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.Options",
+              "PackageVersion": "3.1.13",
+              "PackageNewVersion": "11.0.1",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "bebc67a2-c5a9-4f6b-acb4-96c6340716f5",
+          "ruleId": "NuGet.0004",
+          "projectPath": "Czf.Radiocom.Repository\\Czf.Radiocom.Repository.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Azure.Identity, 1.3.0\n\nRecommendation:\n\nAzure.Identity, 1.21.0",
+              "protected": "Azure.Identity, 1.3.0\n\nRecommendation:\n\nAzure.Identity, 1.21.0"
+            },
+            "kind": "File",
+            "path": "Czf.Radiocom.Repository\\Czf.Radiocom.Repository.csproj",
+            "snippet": "Azure.Identity, 1.3.0\n\nRecommendation:\n\nAzure.Identity, 1.21.0",
+            "protectedSnippet": "Azure.Identity, 1.3.0\n\nRecommendation:\n\nAzure.Identity, 1.21.0",
+            "label": "Azure.Identity 1.3.0",
+            "properties": {
+              "PackageId": "Azure.Identity",
+              "PackageVersion": "1.3.0",
+              "PackageNewVersion": "1.21.0",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "342da60d-3a28-4125-a8b3-99985ee464a5",
+          "ruleId": "NuGet.0005",
+          "projectPath": "Czf.Radiocom.Repository\\Czf.Radiocom.Repository.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Azure.Identity, 1.3.0\n\nRecommendation:\n\nThis version has a vulnerability rated as MODERATE severity, which represents an additional attack surface in enterprise authentication systems and could potentially be chained with other vulnerabilities to create more significant security risks.\nRemove Azure.Identity, and replace with new package Azure.Identity, 1.21.0",
+              "protected": "Azure.Identity, 1.3.0\n\nRecommendation:\n\nThis version has a vulnerability rated as MODERATE severity, which represents an additional attack surface in enterprise authentication systems and could potentially be chained with other vulnerabilities to create more significant security risks.\nRemove Azure.Identity, and replace with new package Azure.Identity, 1.21.0"
+            },
+            "kind": "File",
+            "path": "Czf.Radiocom.Repository\\Czf.Radiocom.Repository.csproj",
+            "snippet": "Azure.Identity, 1.3.0\n\nRecommendation:\n\nThis version has a vulnerability rated as MODERATE severity, which represents an additional attack surface in enterprise authentication systems and could potentially be chained with other vulnerabilities to create more significant security risks.\nRemove Azure.Identity, and replace with new package Azure.Identity, 1.21.0",
+            "protectedSnippet": "Azure.Identity, 1.3.0\n\nRecommendation:\n\nThis version has a vulnerability rated as MODERATE severity, which represents an additional attack surface in enterprise authentication systems and could potentially be chained with other vulnerabilities to create more significant security risks.\nRemove Azure.Identity, and replace with new package Azure.Identity, 1.21.0",
+            "label": "Azure.Identity 1.3.0",
+            "properties": {
+              "PackageId": "Azure.Identity",
+              "PackageVersion": "1.3.0",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "0e5f7015-c4ac-481f-a856-ab7015a215e4",
+          "ruleId": "NuGet.0004",
+          "projectPath": "Czf.Radiocom.Repository\\Czf.Radiocom.Repository.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Azure.Storage.Queues, 12.6.0\n\nRecommendation:\n\nAzure.Storage.Queues, 12.28.2",
+              "protected": "Azure.Storage.Queues, 12.6.0\n\nRecommendation:\n\nAzure.Storage.Queues, 12.28.2"
+            },
+            "kind": "File",
+            "path": "Czf.Radiocom.Repository\\Czf.Radiocom.Repository.csproj",
+            "snippet": "Azure.Storage.Queues, 12.6.0\n\nRecommendation:\n\nAzure.Storage.Queues, 12.28.2",
+            "protectedSnippet": "Azure.Storage.Queues, 12.6.0\n\nRecommendation:\n\nAzure.Storage.Queues, 12.28.2",
+            "label": "Azure.Storage.Queues 12.6.0",
+            "properties": {
+              "PackageId": "Azure.Storage.Queues",
+              "PackageVersion": "12.6.0",
+              "PackageNewVersion": "12.28.2",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "7b4e94aa-976a-4126-a066-3e8f7862566a",
+          "ruleId": "Project.0002",
+          "projectPath": "Czf.Radiocom.Repository\\Czf.Radiocom.Repository.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net6.0\nRecommended target framework: net11.0",
+              "protected": "Current target framework: net6.0\nRecommended target framework: net11.0"
+            },
+            "kind": "File",
+            "path": "Czf.Radiocom.Repository\\Czf.Radiocom.Repository.csproj",
+            "snippet": "Current target framework: net6.0\nRecommended target framework: net11.0",
+            "protectedSnippet": "Current target framework: net6.0\nRecommended target framework: net11.0",
+            "properties": {
+              "CurrentTargetFramework": "net6.0",
+              "RecommendedTargetFramework": "net11.0"
+            }
+          }
+        },
+        {
+          "incidentId": "d33c12ba-55d1-4bd0-a060-e4592958e6ba",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "Czf.Radiocom.Repository\\Czf.Radiocom.Repository.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Uri artistWorkQueueUri = new Uri(options.Value.ArtistWorkQueueUri);",
+              "protected": "T:System.Uri"
+            },
+            "kind": "File",
+            "path": "Czf.Radiocom.Repository\\Implementations\\AzureStorageQueueRadiocomAggregationJobPublisher.cs",
+            "snippet": "Uri artistWorkQueueUri = new Uri(options.Value.ArtistWorkQueueUri);",
+            "protectedSnippet": "T:System.Uri",
+            "label": "T:System.Uri",
+            "properties": {
+              "CharCount": "2837"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 33,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "c504f1f7-d245-4a88-b8e6-28914dc6746e",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "Czf.Radiocom.Repository\\Czf.Radiocom.Repository.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Uri artistWorkQueueUri = new Uri(options.Value.ArtistWorkQueueUri);",
+              "protected": "M:System.Uri.#ctor(System.String)"
+            },
+            "kind": "File",
+            "path": "Czf.Radiocom.Repository\\Implementations\\AzureStorageQueueRadiocomAggregationJobPublisher.cs",
+            "snippet": "Uri artistWorkQueueUri = new Uri(options.Value.ArtistWorkQueueUri);",
+            "protectedSnippet": "M:System.Uri.#ctor(System.String)",
+            "label": "M:System.Uri.#ctor(System.String)",
+            "properties": {
+              "CharCount": "2837"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 33,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "1718c421-8b9d-418e-b35f-9a53ef5fbf40",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "Czf.Radiocom.Repository\\Czf.Radiocom.Repository.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Uri artistQueueUri = new Uri(options.Value.ArtistQueueUri);",
+              "protected": "T:System.Uri"
+            },
+            "kind": "File",
+            "path": "Czf.Radiocom.Repository\\Implementations\\AzureStorageQueueRadiocomAggregationJobPublisher.cs",
+            "snippet": "Uri artistQueueUri = new Uri(options.Value.ArtistQueueUri);",
+            "protectedSnippet": "T:System.Uri",
+            "label": "T:System.Uri",
+            "properties": {
+              "CharCount": "2837"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 31,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "933f1350-e03e-41aa-bae1-ac9a45b0a288",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "Czf.Radiocom.Repository\\Czf.Radiocom.Repository.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Uri artistQueueUri = new Uri(options.Value.ArtistQueueUri);",
+              "protected": "M:System.Uri.#ctor(System.String)"
+            },
+            "kind": "File",
+            "path": "Czf.Radiocom.Repository\\Implementations\\AzureStorageQueueRadiocomAggregationJobPublisher.cs",
+            "snippet": "Uri artistQueueUri = new Uri(options.Value.ArtistQueueUri);",
+            "protectedSnippet": "M:System.Uri.#ctor(System.String)",
+            "label": "M:System.Uri.#ctor(System.String)",
+            "properties": {
+              "CharCount": "2837"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 31,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "658c4086-a29c-4110-869d-3aad09beade2",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "Czf.Radiocom.Repository\\Czf.Radiocom.Repository.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Uri artistWorkQueueUri = new Uri(options.Value.ArtistWorkQueueUri);",
+              "protected": "T:System.Uri"
+            },
+            "kind": "File",
+            "path": "Czf.Radiocom.Repository\\Implementations\\AzureStorageQueueRadiocomAggregationJobPublisher.cs",
+            "snippet": "Uri artistWorkQueueUri = new Uri(options.Value.ArtistWorkQueueUri);",
+            "protectedSnippet": "T:System.Uri",
+            "label": "T:System.Uri",
+            "properties": {
+              "CharCount": "2837"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 33,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "5ff8266f-a4b2-4cd7-98ee-d73eea9355da",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "Czf.Radiocom.Repository\\Czf.Radiocom.Repository.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Uri artistWorkQueueUri = new Uri(options.Value.ArtistWorkQueueUri);",
+              "protected": "M:System.Uri.#ctor(System.String)"
+            },
+            "kind": "File",
+            "path": "Czf.Radiocom.Repository\\Implementations\\AzureStorageQueueRadiocomAggregationJobPublisher.cs",
+            "snippet": "Uri artistWorkQueueUri = new Uri(options.Value.ArtistWorkQueueUri);",
+            "protectedSnippet": "M:System.Uri.#ctor(System.String)",
+            "label": "M:System.Uri.#ctor(System.String)",
+            "properties": {
+              "CharCount": "2837"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 33,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "bee0e301-eba7-4208-b694-2ca2bda93c5c",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "Czf.Radiocom.Repository\\Czf.Radiocom.Repository.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Uri artistQueueUri = new Uri(options.Value.ArtistQueueUri);",
+              "protected": "T:System.Uri"
+            },
+            "kind": "File",
+            "path": "Czf.Radiocom.Repository\\Implementations\\AzureStorageQueueRadiocomAggregationJobPublisher.cs",
+            "snippet": "Uri artistQueueUri = new Uri(options.Value.ArtistQueueUri);",
+            "protectedSnippet": "T:System.Uri",
+            "label": "T:System.Uri",
+            "properties": {
+              "CharCount": "2837"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 31,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "e7c73699-b7f1-4ba7-9e56-a2854ebd95f2",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "Czf.Radiocom.Repository\\Czf.Radiocom.Repository.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Uri artistQueueUri = new Uri(options.Value.ArtistQueueUri);",
+              "protected": "M:System.Uri.#ctor(System.String)"
+            },
+            "kind": "File",
+            "path": "Czf.Radiocom.Repository\\Implementations\\AzureStorageQueueRadiocomAggregationJobPublisher.cs",
+            "snippet": "Uri artistQueueUri = new Uri(options.Value.ArtistQueueUri);",
+            "protectedSnippet": "M:System.Uri.#ctor(System.String)",
+            "label": "M:System.Uri.#ctor(System.String)",
+            "properties": {
+              "CharCount": "2837"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 31,
+            "column": 12
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "Czf.Radiocom.Shared.Contracts\\Czf.Radiocom.Shared.csproj",
+      "startingProject": true,
+      "issues": 4,
+      "storyPoints": 6,
+      "properties": {
+        "appName": "Czf.Radiocom.Shared",
+        "projectKind": "ClassLibrary",
+        "frameworks": [
+          "net6.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 2,
+        "numberOfCodeFiles": 2,
+        "linesTotal": 51,
+        "linesOfCode": 51,
+        "totalApiScanned": 28,
+        "minLinesOfCodeToChange": 3,
+        "maxLinesOfCodeToChange": 3
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "209135e9-8f84-4682-8aaf-08f4593d79c1",
+          "ruleId": "NuGet.0002",
+          "projectPath": "Czf.Radiocom.Shared.Contracts\\Czf.Radiocom.Shared.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.Options, 3.1.13\n\nRecommendation:\n\nRemove Microsoft.Extensions.Options, and replace with new package Microsoft.Extensions.Options 11.0.1",
+              "protected": "Microsoft.Extensions.Options, 3.1.13\n\nRecommendation:\n\nRemove Microsoft.Extensions.Options, and replace with new package Microsoft.Extensions.Options 11.0.1"
+            },
+            "kind": "File",
+            "path": "Czf.Radiocom.Shared.Contracts\\Czf.Radiocom.Shared.csproj",
+            "snippet": "Microsoft.Extensions.Options, 3.1.13\n\nRecommendation:\n\nRemove Microsoft.Extensions.Options, and replace with new package Microsoft.Extensions.Options 11.0.1",
+            "protectedSnippet": "Microsoft.Extensions.Options, 3.1.13\n\nRecommendation:\n\nRemove Microsoft.Extensions.Options, and replace with new package Microsoft.Extensions.Options 11.0.1",
+            "label": "Microsoft.Extensions.Options 3.1.13",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.Options",
+              "PackageVersion": "3.1.13",
+              "PackageNewVersion": "11.0.1",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "891cea75-cc60-418a-b77f-23419d1f4e1f",
+          "ruleId": "NuGet.0004",
+          "projectPath": "Czf.Radiocom.Shared.Contracts\\Czf.Radiocom.Shared.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Data.SqlClient, 4.8.2\n\nRecommendation:\n\nSystem.Data.SqlClient, 4.9.1",
+              "protected": "System.Data.SqlClient, 4.8.2\n\nRecommendation:\n\nSystem.Data.SqlClient, 4.9.1"
+            },
+            "kind": "File",
+            "path": "Czf.Radiocom.Shared.Contracts\\Czf.Radiocom.Shared.csproj",
+            "snippet": "System.Data.SqlClient, 4.8.2\n\nRecommendation:\n\nSystem.Data.SqlClient, 4.9.1",
+            "protectedSnippet": "System.Data.SqlClient, 4.8.2\n\nRecommendation:\n\nSystem.Data.SqlClient, 4.9.1",
+            "label": "System.Data.SqlClient 4.8.2",
+            "properties": {
+              "PackageId": "System.Data.SqlClient",
+              "PackageVersion": "4.8.2",
+              "PackageNewVersion": "4.9.1",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "8c7fddfb-9eb3-4fb1-9da5-0897aa6c2b7d",
+          "ruleId": "Project.0002",
+          "projectPath": "Czf.Radiocom.Shared.Contracts\\Czf.Radiocom.Shared.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net6.0\nRecommended target framework: net11.0",
+              "protected": "Current target framework: net6.0\nRecommended target framework: net11.0"
+            },
+            "kind": "File",
+            "path": "Czf.Radiocom.Shared.Contracts\\Czf.Radiocom.Shared.csproj",
+            "snippet": "Current target framework: net6.0\nRecommended target framework: net11.0",
+            "protectedSnippet": "Current target framework: net6.0\nRecommended target framework: net11.0",
+            "properties": {
+              "CurrentTargetFramework": "net6.0",
+              "RecommendedTargetFramework": "net11.0"
+            }
+          }
+        },
+        {
+          "incidentId": "97a9cde7-b1d8-4112-80f5-35497b545119",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Data.SqlClient, 4.8.6. Add package reference to System.Data.SqlClient, 4.8.6",
+          "projectPath": "Czf.Radiocom.Shared.Contracts\\Czf.Radiocom.Shared.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "conn.AccessToken = await (new AzureServiceTokenProvider(connectionString: \u0022RunAs=App;AppId=0938c8ae-211d-43ee-a8c6-878f08f42471\u0022)).GetAccessTokenAsync(\u0022https://database.windows.net/\u0022, \u00224e72a007-c1d8-4b0f-8fb6-5137abe83221\u0022);",
+              "protected": "P:System.Data.SqlClient.SqlConnection.AccessToken"
+            },
+            "kind": "File",
+            "path": "Czf.Radiocom.Shared.Contracts\\Implementations\\SqlConnectionFactory.cs",
+            "snippet": "conn.AccessToken = await (new AzureServiceTokenProvider(connectionString: \u0022RunAs=App;AppId=0938c8ae-211d-43ee-a8c6-878f08f42471\u0022)).GetAccessTokenAsync(\u0022https://database.windows.net/\u0022, \u00224e72a007-c1d8-4b0f-8fb6-5137abe83221\u0022);",
+            "protectedSnippet": "P:System.Data.SqlClient.SqlConnection.AccessToken",
+            "label": "P:System.Data.SqlClient.SqlConnection.AccessToken",
+            "properties": {
+              "PackageId": "System.Data.SqlClient",
+              "PackageNewVersion": "4.8.6",
+              "CharCount": "1419"
+            },
+            "line": 25,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "92c7f274-1e5b-4f6e-9cef-d26a1127ebf3",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Data.SqlClient, 4.8.6. Add package reference to System.Data.SqlClient, 4.8.6",
+          "projectPath": "Czf.Radiocom.Shared.Contracts\\Czf.Radiocom.Shared.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "SqlConnection conn = new SqlConnection(connectionString);",
+              "protected": "T:System.Data.SqlClient.SqlConnection"
+            },
+            "kind": "File",
+            "path": "Czf.Radiocom.Shared.Contracts\\Implementations\\SqlConnectionFactory.cs",
+            "snippet": "SqlConnection conn = new SqlConnection(connectionString);",
+            "protectedSnippet": "T:System.Data.SqlClient.SqlConnection",
+            "label": "T:System.Data.SqlClient.SqlConnection",
+            "properties": {
+              "PackageId": "System.Data.SqlClient",
+              "PackageNewVersion": "4.8.6",
+              "CharCount": "1419"
+            },
+            "line": 22,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "65c06c13-70af-452e-a139-0af788181698",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Data.SqlClient, 4.8.6. Add package reference to System.Data.SqlClient, 4.8.6",
+          "projectPath": "Czf.Radiocom.Shared.Contracts\\Czf.Radiocom.Shared.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "SqlConnection conn = new SqlConnection(connectionString);",
+              "protected": "M:System.Data.SqlClient.SqlConnection.#ctor(System.String)"
+            },
+            "kind": "File",
+            "path": "Czf.Radiocom.Shared.Contracts\\Implementations\\SqlConnectionFactory.cs",
+            "snippet": "SqlConnection conn = new SqlConnection(connectionString);",
+            "protectedSnippet": "M:System.Data.SqlClient.SqlConnection.#ctor(System.String)",
+            "label": "M:System.Data.SqlClient.SqlConnection.#ctor(System.String)",
+            "properties": {
+              "PackageId": "System.Data.SqlClient",
+              "PackageNewVersion": "4.8.6",
+              "CharCount": "1419"
+            },
+            "line": 22,
+            "column": 12
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "Czf.Radiocom.Tests\\Czf.Radiocom.Tests.csproj",
+      "startingProject": true,
+      "issues": 1,
+      "storyPoints": 1,
+      "properties": {
+        "appName": "Czf.Radiocom.Tests",
+        "projectKind": "DotNetCoreApp",
+        "frameworks": [
+          "net6.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": true,
+        "numberOfFiles": 4,
+        "numberOfCodeFiles": 1,
+        "linesTotal": 2078,
+        "linesOfCode": 123,
+        "totalApiScanned": 167,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "6db878ca-bf95-48f2-98e1-1068e711d8a6",
+          "ruleId": "Project.0002",
+          "projectPath": "Czf.Radiocom.Tests\\Czf.Radiocom.Tests.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net6.0\nRecommended target framework: net11.0",
+              "protected": "Current target framework: net6.0\nRecommended target framework: net11.0"
+            },
+            "kind": "File",
+            "path": "Czf.Radiocom.Tests\\Czf.Radiocom.Tests.csproj",
+            "snippet": "Current target framework: net6.0\nRecommended target framework: net11.0",
+            "protectedSnippet": "Current target framework: net6.0\nRecommended target framework: net11.0",
+            "properties": {
+              "CurrentTargetFramework": "net6.0",
+              "RecommendedTargetFramework": "net11.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "RadiocomDataAggregationEngine\\RadiocomDataAggregationEngine.csproj",
+      "startingProject": true,
+      "issues": 2,
+      "storyPoints": 2,
+      "properties": {
+        "appName": "RadiocomDataAggregationEngine",
+        "projectKind": "ClassLibrary",
+        "frameworks": [
+          "net6.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 9,
+        "numberOfCodeFiles": 9,
+        "linesTotal": 346,
+        "linesOfCode": 346,
+        "totalApiScanned": 185,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "b2e66f12-6f67-4889-a73b-58dd5f6b4719",
+          "ruleId": "NuGet.0005",
+          "projectPath": "RadiocomDataAggregationEngine\\RadiocomDataAggregationEngine.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Azure.Cosmos.Table, 1.0.8\n\nRecommendation:\n\nPlease note, this package is obsolete as of 3/31/2023 and is no longer maintained or monitored. Microsoft encourages you to upgrade to the replacement package, Azure.Data.Tables, to continue receiving updates. Refer to the migration guide (https://github.com/Azure/azure-sdk-for-net/blob/main/sdk/tables/Azure.Data.Tables/MigrationGuide.md) for guidance on upgrading. Refer to our deprecation policy (https://aka.ms/azsdk/support-policies) for more details.\nRemove Microsoft.Azure.Cosmos.Table, and replace with new package Microsoft.Azure.Cosmos.Table, 1.0.8",
+              "protected": "Microsoft.Azure.Cosmos.Table, 1.0.8\n\nRecommendation:\n\nPlease note, this package is obsolete as of 3/31/2023 and is no longer maintained or monitored. Microsoft encourages you to upgrade to the replacement package, Azure.Data.Tables, to continue receiving updates. Refer to the migration guide (https://github.com/Azure/azure-sdk-for-net/blob/main/sdk/tables/Azure.Data.Tables/MigrationGuide.md) for guidance on upgrading. Refer to our deprecation policy (https://aka.ms/azsdk/support-policies) for more details.\nRemove Microsoft.Azure.Cosmos.Table, and replace with new package Microsoft.Azure.Cosmos.Table, 1.0.8"
+            },
+            "kind": "File",
+            "path": "RadiocomDataAggregationEngine\\RadiocomDataAggregationEngine.csproj",
+            "snippet": "Microsoft.Azure.Cosmos.Table, 1.0.8\n\nRecommendation:\n\nPlease note, this package is obsolete as of 3/31/2023 and is no longer maintained or monitored. Microsoft encourages you to upgrade to the replacement package, Azure.Data.Tables, to continue receiving updates. Refer to the migration guide (https://github.com/Azure/azure-sdk-for-net/blob/main/sdk/tables/Azure.Data.Tables/MigrationGuide.md) for guidance on upgrading. Refer to our deprecation policy (https://aka.ms/azsdk/support-policies) for more details.\nRemove Microsoft.Azure.Cosmos.Table, and replace with new package Microsoft.Azure.Cosmos.Table, 1.0.8",
+            "protectedSnippet": "Microsoft.Azure.Cosmos.Table, 1.0.8\n\nRecommendation:\n\nPlease note, this package is obsolete as of 3/31/2023 and is no longer maintained or monitored. Microsoft encourages you to upgrade to the replacement package, Azure.Data.Tables, to continue receiving updates. Refer to the migration guide (https://github.com/Azure/azure-sdk-for-net/blob/main/sdk/tables/Azure.Data.Tables/MigrationGuide.md) for guidance on upgrading. Refer to our deprecation policy (https://aka.ms/azsdk/support-policies) for more details.\nRemove Microsoft.Azure.Cosmos.Table, and replace with new package Microsoft.Azure.Cosmos.Table, 1.0.8",
+            "label": "Microsoft.Azure.Cosmos.Table 1.0.8",
+            "properties": {
+              "PackageId": "Microsoft.Azure.Cosmos.Table",
+              "PackageVersion": "1.0.8",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "244d1f90-dee4-4d54-a2b6-88c584756b9f",
+          "ruleId": "Project.0002",
+          "projectPath": "RadiocomDataAggregationEngine\\RadiocomDataAggregationEngine.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net6.0\nRecommended target framework: net11.0",
+              "protected": "Current target framework: net6.0\nRecommended target framework: net11.0"
+            },
+            "kind": "File",
+            "path": "RadiocomDataAggregationEngine\\RadiocomDataAggregationEngine.csproj",
+            "snippet": "Current target framework: net6.0\nRecommended target framework: net11.0",
+            "protectedSnippet": "Current target framework: net6.0\nRecommended target framework: net11.0",
+            "properties": {
+              "CurrentTargetFramework": "net6.0",
+              "RecommendedTargetFramework": "net11.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    }
+  ],
+  "rules": {
+    "Project.0002": {
+      "id": "Project.0002",
+      "isFeature": false,
+      "description": "Project\u0027s target framework(s) needs to be changed to the new target framework that you selected for this upgrade.\n\nDuring upgrade target framework will be adjusted to corresponding platform when applicable. In some cases project would result in multiple target frameworks after the upgrade if it was using features that now have their own platforms in modern .NET frameworks (windows, iOS, Android etc).",
+      "label": "Project\u0027s target framework(s) needs to be changed",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Overview of porting from .NET Framework to .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        },
+        {
+          "title": ".NET project SDKs",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265226",
+          "isCustom": false
+        }
+      ]
+    },
+    "NuGet.0002": {
+      "id": "NuGet.0002",
+      "isFeature": false,
+      "description": "NuGet package upgrade is recommended for selected target framework.\n\nStandard .NET packages are recommended to have versions matching version of .NET that project targets.\n\nSome other packages also are known to work better for selected target frameworks.",
+      "label": "NuGet package upgrade is recommended",
+      "severity": "Potential",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262530",
+          "isCustom": false
+        }
+      ]
+    },
+    "NuGet.0004": {
+      "id": "NuGet.0004",
+      "isFeature": false,
+      "description": "NuGet package contains security vulnerabilities.\n\nPackage needs to be upgraded to a newer version that addresses known security vulnerabilities.",
+      "label": "NuGet package contains security vulnerability",
+      "severity": "Optional",
+      "effort": 1
+    },
+    "Api.0002": {
+      "id": "Api.0002",
+      "isFeature": false,
+      "description": "API is source incompatible for selected .NET version: requires code changes to compile successfully when targeting a new version, such as removing obsolete APIs or changing method signatures.",
+      "label": "Source incompatible for selected .NET version",
+      "severity": "Potential",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Breaking changes in .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262679",
+          "isCustom": false
+        }
+      ]
+    },
+    "NuGet.0005": {
+      "id": "NuGet.0005",
+      "isFeature": false,
+      "description": "NuGet package is deprecated.\n\nGo to its documentation and if there is a guidance for replacement of functionality provided by this package.",
+      "label": "NuGet package is deprecated",
+      "severity": "Optional",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262531",
+          "isCustom": false
+        }
+      ]
+    },
+    "Api.0003": {
+      "id": "Api.0003",
+      "isFeature": false,
+      "description": "API has a behavioral change in selected .NET version: code and binaries may behave differently at runtime without needing recompilation, but the new behavior might be undesirable and require updates.",
+      "label": "Behavioral change in selected .NET version",
+      "severity": "Potential",
+      "effort": 1
+    },
+    "AzureFunctionsUpgrade.0002": {
+      "id": "AzureFunctionsUpgrade.0002",
+      "isFeature": true,
+      "description": "When migrating from in-proc to isolated, enable the use of the V2 model for Azure Functions projects and enable Application Insights.",
+      "label": "Enable the use of the V2 model for Azure Functions projects and enable Application Insights.",
+      "severity": "Mandatory",
+      "effort": 3,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2342114",
+          "isCustom": false
+        },
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2341915",
+          "isCustom": false
+        }
+      ]
+    }
+  }
+}

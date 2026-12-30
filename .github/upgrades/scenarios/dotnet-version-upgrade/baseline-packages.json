@@ -1,0 +1,239 @@
+{
+  "version": 1,
+  "parameters": "",
+  "projects": [
+    {
+      "path": "C:/dev/solutions/RadiocomDataAggregationEngine/RadiocomDataAggregationEngine/RadiocomDataAggregationEngine.csproj",
+      "frameworks": [
+        {
+          "framework": "net6.0",
+          "topLevelPackages": [
+            {
+              "id": "Microsoft.Azure.Cosmos.Table",
+              "requestedVersion": "1.0.8",
+              "resolvedVersion": "1.0.8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "C:/dev/solutions/RadiocomDataAggregationEngine/Czf.Radiocom.Event.Repository/Czf.Radiocom.Event.Repository.csproj",
+      "frameworks": [
+        {
+          "framework": "net6.0",
+          "topLevelPackages": [
+            {
+              "id": "Dapper",
+              "requestedVersion": "2.0.78",
+              "resolvedVersion": "2.0.78"
+            },
+            {
+              "id": "Microsoft.Azure.Services.AppAuthentication",
+              "requestedVersion": "1.6.0",
+              "resolvedVersion": "1.6.0"
+            },
+            {
+              "id": "Microsoft.Extensions.Options",
+              "requestedVersion": "3.1.13",
+              "resolvedVersion": "3.1.13"
+            },
+            {
+              "id": "System.Data.SqlClient",
+              "requestedVersion": "4.8.2",
+              "resolvedVersion": "4.8.2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "C:/dev/solutions/RadiocomDataAggregationEngine/Czf.Radiocom.Aggregation.Contracts/Czf.Radiocom.Aggregation.Contracts.csproj",
+      "frameworks": [
+        {
+          "framework": "net6.0"
+        }
+      ]
+    },
+    {
+      "path": "C:/dev/solutions/RadiocomDataAggregationEngine/Czf.Radiocom.Aggregation.Entities/Czf.Radiocom.Aggregation.Entities.csproj",
+      "frameworks": [
+        {
+          "framework": "net6.0"
+        }
+      ]
+    },
+    {
+      "path": "C:/dev/solutions/RadiocomDataAggregationEngine/Czf.Radiocom.Tests/Czf.Radiocom.Tests.csproj",
+      "frameworks": [
+        {
+          "framework": "net6.0",
+          "topLevelPackages": [
+            {
+              "id": "Microsoft.NET.Test.Sdk",
+              "requestedVersion": "16.8.3",
+              "resolvedVersion": "16.8.3"
+            },
+            {
+              "id": "NSubstitute",
+              "requestedVersion": "4.2.2",
+              "resolvedVersion": "4.2.2"
+            },
+            {
+              "id": "NSubstitute.Analyzers.CSharp",
+              "requestedVersion": "1.0.14",
+              "resolvedVersion": "1.0.14"
+            },
+            {
+              "id": "NUnit",
+              "requestedVersion": "3.13.1",
+              "resolvedVersion": "3.13.1"
+            },
+            {
+              "id": "NUnit3TestAdapter",
+              "requestedVersion": "3.17.0",
+              "resolvedVersion": "3.17.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "C:/dev/solutions/RadiocomDataAggregationEngine/Czf.Radiocom.Aggregation.Cache/Czf.Radiocom.Aggregation.Cache.csproj",
+      "frameworks": [
+        {
+          "framework": "net6.0",
+          "topLevelPackages": [
+            {
+              "id": "Microsoft.Azure.Cosmos.Table",
+              "requestedVersion": "1.0.8",
+              "resolvedVersion": "1.0.8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "C:/dev/solutions/RadiocomDataAggregationEngine/Czf.Radiocom.Aggregation.App/Czf.Radiocom.Aggregation.App.csproj",
+      "frameworks": [
+        {
+          "framework": "net10.0",
+          "topLevelPackages": [
+            {
+              "id": "Azure.Monitor.OpenTelemetry.Exporter",
+              "requestedVersion": "1.10.0",
+              "resolvedVersion": "1.10.0"
+            },
+            {
+              "id": "Microsoft.AspNetCore.Mvc.NewtonsoftJson",
+              "requestedVersion": "10.0.16",
+              "resolvedVersion": "10.0.16"
+            },
+            {
+              "id": "Microsoft.Azure.Functions.Worker",
+              "requestedVersion": "2.52.0",
+              "resolvedVersion": "2.52.0"
+            },
+            {
+              "id": "Microsoft.Azure.Functions.Worker.Extensions.Http.AspNetCore",
+              "requestedVersion": "2.1.1",
+              "resolvedVersion": "2.1.1"
+            },
+            {
+              "id": "Microsoft.Azure.Functions.Worker.Extensions.Storage.Queues",
+              "requestedVersion": "5.5.6",
+              "resolvedVersion": "5.5.6"
+            },
+            {
+              "id": "Microsoft.Azure.Functions.Worker.OpenTelemetry",
+              "requestedVersion": "1.2.0",
+              "resolvedVersion": "1.2.0"
+            },
+            {
+              "id": "Microsoft.Azure.Functions.Worker.Sdk.Analyzers",
+              "requestedVersion": "[1.2.2, )",
+              "resolvedVersion": "1.2.2",
+              "autoReferenced": "true"
+            },
+            {
+              "id": "Microsoft.Azure.Functions.Worker.Sdk.Generators",
+              "requestedVersion": "[1.4.0, )",
+              "resolvedVersion": "1.4.0",
+              "autoReferenced": "true"
+            },
+            {
+              "id": "Newtonsoft.Json",
+              "requestedVersion": "13.0.4",
+              "resolvedVersion": "13.0.4"
+            },
+            {
+              "id": "OpenTelemetry.Extensions.Hosting",
+              "requestedVersion": "1.22.0",
+              "resolvedVersion": "1.22.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "C:/dev/solutions/RadiocomDataAggregationEngine/Czf.Radiocom.Repository/Czf.Radiocom.Repository.csproj",
+      "frameworks": [
+        {
+          "framework": "net6.0",
+          "topLevelPackages": [
+            {
+              "id": "Azure.Identity",
+              "requestedVersion": "1.3.0",
+              "resolvedVersion": "1.3.0"
+            },
+            {
+              "id": "Azure.Storage.Queues",
+              "requestedVersion": "12.6.0",
+              "resolvedVersion": "12.6.0"
+            },
+            {
+              "id": "Dapper",
+              "requestedVersion": "2.0.78",
+              "resolvedVersion": "2.0.78"
+            },
+            {
+              "id": "Microsoft.Extensions.Logging.Abstractions",
+              "requestedVersion": "3.1.13",
+              "resolvedVersion": "3.1.13"
+            },
+            {
+              "id": "Microsoft.Extensions.Options",
+              "requestedVersion": "3.1.13",
+              "resolvedVersion": "3.1.13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "C:/dev/solutions/RadiocomDataAggregationEngine/Czf.Radiocom.Shared.Contracts/Czf.Radiocom.Shared.csproj",
+      "frameworks": [
+        {
+          "framework": "net6.0",
+          "topLevelPackages": [
+            {
+              "id": "Microsoft.Azure.Services.AppAuthentication",
+              "requestedVersion": "1.6.0",
+              "resolvedVersion": "1.6.0"
+            },
+            {
+              "id": "Microsoft.Extensions.Options",
+              "requestedVersion": "3.1.13",
+              "resolvedVersion": "3.1.13"
+            },
+            {
+              "id": "System.Data.SqlClient",
+              "requestedVersion": "4.8.2",
+              "resolvedVersion": "4.8.2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

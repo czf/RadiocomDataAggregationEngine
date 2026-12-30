@@ -1,6 +1,6 @@
 using System;
 using System.Linq;
-using Microsoft.Azure.Cosmos.Table;
+using Azure.Data.Tables;
 using Czf.Radiocom.Event.Repository.Contracts;
 using Czf.Radiocom.Event.Repository.Implementations;
 using Microsoft.Extensions.Options;
@@ -31,7 +31,7 @@ namespace Czf.Radiocom.Tests
             SqlArtistEventRepositoryOptions optionsValue = new SqlArtistEventRepositoryOptions()
             {
                 ConnectionString = "Server=.;Database=radiocom;Trusted_Connection=True;",
-                
+
             };
             options.Value.Returns(optionsValue);
 
@@ -54,28 +54,14 @@ namespace Czf.Radiocom.Tests
         [Test]
         public void Test2() 
         {
-            CloudStorageAccount storageAccount = CloudStorageAccount.Parse("UseDevelopmentStorage=true");
-            var client = storageAccount.CreateCloudTableClient(new TableClientConfiguration());
-            var tableReference = client.GetTableReference("ArtistEventCache");
-            tableReference.CreateIfNotExists();
-            var operation  = TableOperation.Insert(new entity() { Id = 44, ArtistName = "some name" , RowKey = string.Empty });
-            var operationResult = tableReference.Execute(operation);
-            
-        }
-        public class entity : TableEntity
-        {
-            private int _Id;
-            public int Id
+            var tableClient = new TableClient("UseDevelopmentStorage=true", "ArtistEventCache");
+            tableClient.CreateIfNotExists();
+            var tableEntity = new TableEntity("44", string.Empty)
             {
-                get => _Id;
-                set
-                {
-                    _Id = value;
-                    PartitionKey = value.ToString();
-                }
-            }
-            public string ArtistName { get; set; }
-
+                ["Id"] = 44,
+                ["ArtistName"] = "some name"
+            };
+            tableClient.UpsertEntity(tableEntity, TableUpdateMode.Replace);
         }
 
         [Test]
@@ -93,6 +79,10 @@ namespace Czf.Radiocom.Tests
                 new TempSeriesValue(){Timestamp = DateTimeOffset.Now.AddDays(-7), Value = 7}
             };
             await cacheStorage.StoreTimeSeriesValuesAsync(l, 11, Aggregation.Contracts.Values.TimeSeries.SevenDays);
+            var fetchedValues = await cacheStorage.FetchTimeSeriesValuesAsync(11, Aggregation.Contracts.Values.TimeSeries.SevenDays);
+
+            Assert.That(fetchedValues.Select(x => x.Value), Is.EqualTo(l.Select(x => x.Value)));
+            Assert.That(fetchedValues.Select(x => x.Timestamp), Is.EqualTo(l.Select(x => x.Timestamp)));
         }
 
         public class TempSeriesValue : ITimeSeriesValue
@@ -120,4 +110,3 @@ namespace Czf.Radiocom.Tests
 
     }
 }
-//https://docs.microsoft.com/en-us/azure/cosmos-db/tutorial-develop-table-dotnet?toc=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fazure%2Fstorage%2Ftables%2Ftoc.json&bc=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fazure%2Fbread%2Ftoc.json#install-the-required-nuget-package

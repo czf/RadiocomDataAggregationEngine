@@ -1,7 +1,6 @@
 using System;
 using System.Threading.Tasks;
-using Microsoft.Azure.WebJobs;
-using Microsoft.Azure.WebJobs.Host;
+using Microsoft.Azure.Functions.Worker;
 using Microsoft.Extensions.Logging;
 using RadiocomDataAggregationEngine;
 
@@ -10,16 +9,20 @@ namespace Czf.Radiocom.Aggregation.App
     public class RunArtistAggregationJob
     {
         private readonly RadiocomDataArtistEventAggregationEngine _radiocomDataArtistEventAggregationEngine;
+        private readonly ILogger<RunArtistAggregationJob> _logger;
 
-        public RunArtistAggregationJob(RadiocomDataArtistEventAggregationEngine radiocomDataArtistEventAggregationEngine)
+        public RunArtistAggregationJob(
+            RadiocomDataArtistEventAggregationEngine radiocomDataArtistEventAggregationEngine,
+            ILogger<RunArtistAggregationJob> logger)
         {
             _radiocomDataArtistEventAggregationEngine = radiocomDataArtistEventAggregationEngine;
+            _logger = logger;
         }
 
-        [FunctionName("RunArtistAggregationJob")]
-        public async Task Run([QueueTrigger("czf-radiocom-artist-aggregationjob")]string myQueueItem, ILogger log)
+        [Function("RunArtistAggregationJob")]
+        public async Task Run([QueueTrigger("czf-radiocom-artist-aggregationjob")] string myQueueItem)
         {
-            log.LogInformation($"C# Queue trigger function processed: {myQueueItem}");
+            _logger.LogInformation($"C# Queue trigger function processed: {myQueueItem}");
             await _radiocomDataArtistEventAggregationEngine.ProcessArtist(int.Parse(myQueueItem));
         }
     }

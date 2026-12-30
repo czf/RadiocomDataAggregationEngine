@@ -1,0 +1,14 @@
+{
+  "scenarioId": "azure-functions-upgrade",
+  "operationId": "89eb81ba-6b15-46aa-b596-21353cdb6321",
+  "description": "Upgrade Azure Functions project from in-process model to isolated worker model. Use when user wants to migrate Azure Functions from in-proc to isolated, upgrade Functions hosting model, or modernize Azure Functions projects.\n",
+  "startTime": "2026-12-28T04:58:03.4713702Z",
+  "lastUpdateTime": "2026-12-28T16:52:46.8044939Z",
+  "properties": {
+    "UpgradeTargetFramework": "net10.0",
+    "taskStates": {
+      "01-isolated-functions-app": "Completed"
+    }
+  },
+  "folderPath": ""
+}

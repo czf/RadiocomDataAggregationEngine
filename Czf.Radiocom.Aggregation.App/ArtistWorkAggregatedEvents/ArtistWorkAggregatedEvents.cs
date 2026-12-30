@@ -1,22 +1,22 @@
-using System;
+using System.Collections.Generic;
 using System.IO;
 using System.Threading.Tasks;
-using Microsoft.AspNetCore.Mvc;
-using Microsoft.Azure.WebJobs;
-using Microsoft.Azure.WebJobs.Extensions.Http;
+using Czf.Radiocom.Aggregation.Contracts;
+using Czf.Radiocom.Aggregation.Contracts.Values;
 using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.Azure.Functions.Worker;
+using Microsoft.Azure.Functions.Worker.Http;
 using Microsoft.Extensions.Logging;
 using Newtonsoft.Json;
-using System.Collections.Generic;
-using Czf.Radiocom.Aggregation.Contracts.Values;
-using Czf.Radiocom.Aggregation.Contracts;
 using RadiocomDataAggregationEngine.ArtistWork;
 
 namespace Czf.Radiocom.Aggregation.App
 {
     public class ArtistWorkAggregatedEvents
     {
-        private readonly ArtistWorkAggregatedEventRequestEngine _ArtistWorkAggregatedEventRequestEngine;
+        private readonly ArtistWorkAggregatedEventRequestEngine _artistWorkAggregatedEventRequestEngine;
+        private readonly ILogger<ArtistWorkAggregatedEvents> _logger;
 
         private class ArtistWorkAggregatedEventsRequest : IArtistWorkAggregatedEventsRequest
         {
@@ -24,22 +24,23 @@ namespace Czf.Radiocom.Aggregation.App
             public TimeSeries TimeSeries { get; set; }
         }
 
-        public ArtistWorkAggregatedEvents(ArtistWorkAggregatedEventRequestEngine ArtistWorkAggregatedEventRequestEngine)
+        public ArtistWorkAggregatedEvents(
+            ArtistWorkAggregatedEventRequestEngine artistWorkAggregatedEventRequestEngine,
+            ILogger<ArtistWorkAggregatedEvents> logger)
         {
-            _ArtistWorkAggregatedEventRequestEngine = ArtistWorkAggregatedEventRequestEngine;
+            _artistWorkAggregatedEventRequestEngine = artistWorkAggregatedEventRequestEngine;
+            _logger = logger;
         }
 
-        [FunctionName("ArtistWorkAggregatedEvents")]
+        [Function("ArtistWorkAggregatedEvents")]
         public async Task<IActionResult> Run(
-            [HttpTrigger(AuthorizationLevel.Anonymous, "post", Route = null)]  HttpRequest req,
-            ILogger log)
+            [HttpTrigger(AuthorizationLevel.Anonymous, "post", Route = null)] HttpRequest req)
         {
-            log.LogInformation("C# HTTP trigger function processed a request.");
+            _logger.LogInformation("C# HTTP trigger function processed a request.");
 
             string requestBody = await new StreamReader(req.Body).ReadToEndAsync();
             var data = JsonConvert.DeserializeObject<ArtistWorkAggregatedEventsRequest>(requestBody);
-            var result = await _ArtistWorkAggregatedEventRequestEngine.GetArtistWorkAggregatedEventsAsync(data);
-            
+            var result = await _artistWorkAggregatedEventRequestEngine.GetArtistWorkAggregatedEventsAsync(data);
 
             return new OkObjectResult(result);
         }
